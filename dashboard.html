@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Alumni System</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            display: flex;
+            width: 100%;
+            min-height: 100vh;
+        }
+
+        .sidebar {
+            background-color: #222;
+            color: #fff;
+            width: 250px;
+            padding: 20px;
+        }
+
+        .sidebar h2 {
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .sidebar li {
+            margin-bottom: 10px;
+        }
+
+        .sidebar li a {
+            color: #fff;
+            text-decoration: none;
+            display: block;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .sidebar li a:hover {
+            background-color: #333;
+        }
+
+        .content {
+            padding: 20px;
+            flex: 1;
+        }
+
+        .content h1 {
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        .dashboard {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .dashboard-card {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .dashboard-card h3 {
+            margin-top: 0;
+            margin-bottom: 10px;
+            font-size: 1.5rem;
+        }
+
+        .dashboard-card .count {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .dashboard-card .details {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .dashboard-card .details a {
+            display: inline-block;
+            padding: 8px 15px;
+            background-color: #007bff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <h2>Admin</h2>
+            <p>admin@gmail.com</p>
+            <ul>
+                <li><a href="#">Dashboard</a></li>
+                <li><a href="#">Course</a></li>
+                <li><a href="#">Events</a></li>
+                <li><a href="#">Alumni List</a></li>
+                <li><a href="#">Job Posts</a></li>
+                <li><a href="#">Pages</a></li>
+                <li><a href="#">Report</a></li>
+            </ul>
+        </div>
+        <div class="content">
+            <h1>College Alumni System</h1>
+            <h2>Dashboard</h2>
+            <div class="dashboard">
+                <div class="dashboard-card">
+                    <h3>Total Events</h3>
+                    <div class="count">5</div>
+                    <div class="details"><a href="#">View Details</a></div>
+                </div>
+                <div class="dashboard-card">
+                    <h3>Total Course</h3>
+                    <div class="count">11</div>
+                    <div class="details"><a href="#">View Details</a></div>
+                </div>
+                <div class="dashboard-card">
+                    <h3>New Job Post Request</h3>
+                    <div class="count">3</div>
+                    <div class="details"><a href="#">View Details</a></div>
+                </div>
+                <div class="dashboard-card">
+                    <h3>Approved Job Post</h3>
+                    <div class="count">2</div>
+                    <div class="details"><a href="#">View Detail</a></div>
+                </div>
+                <div class="dashboard-card">
+                    <h3>Canceled/Rejected Job Post</h3>
+                    <div class="count">0</div>
+                    <div class="details"><a href="#">View Details</a></div>
+                </div>
+                <div class="dashboard-card">
+                    <h3>Total Job Request</h3>
+                    <div class="count">5</div>
+                    <div class="details"><a href="#">View Details</a></div>
+                </div>
+                <div class="dashboard-card">
+                    <h3>Total Alumni Reg</h3>
+                    <div class="count">5</div>
+                    <div class="details"><a href="#">View Details</a></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
